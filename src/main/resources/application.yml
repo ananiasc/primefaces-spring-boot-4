@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: primefaces-spring-boot-4
+
+joinfaces:
+  faces:
+    project-stage: development
+  primefaces:
+    theme: "#{temaBean.tema}"
